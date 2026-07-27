@@ -1,0 +1,5 @@
+.about-page{display:grid;gap:1.2rem}
+.about-page__highlight{background:linear-gradient(90deg,var(--cyan-1),var(--violet-1));padding:1.1rem;border-radius:12px;color:var(--white);box-shadow:var(--soft-shadow)}
+.about-page__highlight h2{margin:0 0 .4rem}
+
+@media(max-width:760px){.about-page__highlight{text-align:center}}

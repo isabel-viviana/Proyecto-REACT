@@ -1,0 +1,6 @@
+.contact-page{display:grid;gap:1.25rem}
+.contact-page__card{background:var(--card-bg);padding:1.1rem;border-radius:12px;box-shadow:var(--soft-shadow);border:1px solid rgba(15,35,60,0.04)}
+.contact-page__card h2{margin:0 0 .6rem}
+.contact-page__card p{margin:0 0 .5rem;color:var(--text-muted)}
+
+@media(max-width:760px){.contact-page{padding:0 1rem}}

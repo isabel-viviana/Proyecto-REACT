@@ -1,0 +1,207 @@
+/* ============================================
+   Design System — Global Variables & Base Reset
+   ============================================ */
+
+:root {
+  /* ---- Palette (Betowa-inspired) ---- */
+  --blue-1: #00B8FF;
+  --teal-1: #00D4C8;
+  --cyan-1: #27E5FF;
+  --violet-1: #6A5CFF;
+  --violet-2: #7F5AF0;
+  --white: #FFFFFF;
+  --muted-1: #F5F7FA;
+  --text-primary: #0f2633;
+  --text-muted: #5b7189;
+  --card-bg: #ffffff;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --soft-shadow: 0 8px 30px rgba(15, 35, 60, 0.06);
+
+  /* ---- Typography ---- */
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --heading: var(--sans);
+  --mono: ui-monospace, Consolas, monospace;
+
+  font-family: var(--sans);
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.18px;
+  color: var(--text-primary);
+  background: var(--muted-1);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+/* ---- Base Reset ---- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, var(--muted-1) 0%, #eef5ff 100%);
+  color: var(--text-primary);
+}
+
+a {
+  color: inherit;
+}
+
+/* ---- Typography ---- */
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+h1 {
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  line-height: 1.05;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.25rem;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0 0 1rem;
+  color: var(--text-muted);
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-primary);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--muted-1);
+}
+
+/* ============================================
+   Layout helpers
+   ============================================ */
+.container {
+  width: min(1120px, 94%);
+  margin: 0 auto;
+}
+
+.section {
+  padding: 3.2rem 0;
+}
+
+.content {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   Cards
+   ============================================ */
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  box-shadow: var(--soft-shadow);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 40px rgba(15, 35, 60, 0.09);
+}
+
+/* ============================================
+   Buttons
+   ============================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  border: 0;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn--primary {
+  background: linear-gradient(90deg, var(--blue-1) 0%, var(--teal-1) 100%);
+  color: var(--white);
+  box-shadow: 0 8px 28px rgba(6, 124, 158, 0.12);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.btn--primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 48px rgba(6, 124, 158, 0.14);
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--text-primary);
+  border-radius: 12px;
+  padding: 0.5rem 0.9rem;
+}
+
+/* ============================================
+   Grid helpers
+   ============================================ */
+.grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.grid--cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid--cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* ============================================
+   Small utilities
+   ============================================ */
+.muted {
+  color: var(--text-muted);
+}
+
+.center {
+  text-align: center;
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+@media (max-width: 900px) {
+  .grid--cols-3,
+  .grid--cols-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 2rem 0;
+  }
+}

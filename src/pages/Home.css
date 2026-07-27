@@ -1,0 +1,8 @@
+.home-page{display:grid;gap:1.25rem}
+.home-page__intro{background:linear-gradient(90deg,var(--blue-1) 0%, var(--teal-1) 100%);padding:2rem;border-radius:16px;color:var(--white);box-shadow:var(--soft-shadow)}
+.home-page__intro h1{color:var(--white);font-size:clamp(1.6rem,3vw,2.6rem)}
+.home-page__intro p{color:rgba(255,255,255,0.95)}
+.home-page__list{display:grid;gap:.6rem;padding-left:1.05rem;margin:0}
+.home-page__list li{background:var(--card-bg);padding:.6rem;border-radius:12px;color:var(--text-primary);font-weight:600;box-shadow:var(--soft-shadow)}
+
+@media(max-width:760px){.home-page__intro{text-align:center}}

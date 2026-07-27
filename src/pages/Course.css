@@ -1,0 +1,46 @@
+.course-page {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.course-page h1 {
+  margin-bottom: 0.6rem;
+}
+
+.course-page__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.course-page__list {
+  display: grid;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.course-page__list li {
+  background: var(--card-bg);
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: var(--soft-shadow);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+@media (max-width: 900px) {
+  .course-page__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .course-page__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .course-page__list {
+    gap: 0.8rem;
+  }
+}
